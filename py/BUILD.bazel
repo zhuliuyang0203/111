@@ -233,6 +233,9 @@ py_library(
         "selenium/__init__.py",
         "selenium/webdriver/__init__.py",
     ] + glob(["selenium/common/**/*.py"]),
+    data = [
+        "selenium/webdriver/__init__.pyi",
+    ],
     imports = ["."],
     visibility = ["//visibility:public"],
 )
